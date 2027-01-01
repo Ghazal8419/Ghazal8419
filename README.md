@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Ghazal 👋
 
-<!--
-**Ghazal8419/Ghazal8419** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a developer learning and building projects in **embedded systems (Arduino/C++)**, **automation (n8n)**, **SQL & data analytics**, and **2D game development (Unity)**.
 
-Here are some ideas to get you started:
+## Featured Repositories
+- [embedded-and-real-time-system](https://github.com/Ghazal8419/embedded-and-real-time-system) — Open-source Arduino Uno projects with Wokwi simulations (`Traffic-Light-Control`, `Ultrasonic-Distance-Sensor`, `Servo-Potentiometer-Control`)
+- [n8n](https://github.com/Ghazal8419/n8n) — Workflow automation projects and experiments with n8n
+- **Unity-2d-platformer** — 2D platformer game built in Unity
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Exploring
+- **C++ & Real-Time Embedded Systems** (Arduino, sensors, PWM control)
+- **SQL & Data Analytics** (PostgreSQL, SQLite)
+- **Workflow Automation** (n8n)
